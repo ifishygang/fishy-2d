@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://bkl5eq2fk6e66"]
+
+[ext_resource type="Script" uid="uid://7rkjtfomaphu" path="res://assets/sounds/audio_controller.gd" id="1_ym1a5"]
+[ext_resource type="AudioStream" uid="uid://cg8j8ik1c4x7f" path="res://assets/sounds/fish1.wav" id="2_0cfl2"]
+[ext_resource type="AudioStream" uid="uid://rxcv1hbom5p6" path="res://assets/sounds/jump.mp3" id="3_0cfl2"]
+[ext_resource type="AudioStream" uid="uid://bvkyqr44urhkm" path="res://assets/sounds/fish_collect.wav" id="4_mfqpx"]
+
+[node name="Audio Controller" type="Node2D" unique_id=1933330914]
+script = ExtResource("1_ym1a5")
+
+[node name="fish_casting" type="AudioStreamPlayer" parent="." unique_id=1522370258]
+stream = ExtResource("2_0cfl2")
+
+[node name="fish_catching" type="AudioStreamPlayer" parent="." unique_id=554626441]
+
+[node name="jump" type="AudioStreamPlayer" parent="." unique_id=1153774001]
+stream = ExtResource("3_0cfl2")
+
+[node name="fish_collect" type="AudioStreamPlayer" parent="." unique_id=752394816]
+stream = ExtResource("4_mfqpx")

@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://be8jg78dt5x0i"]
+
+[ext_resource type="Script" uid="uid://cji8qwcggcu0w" path="res://scripts/sign.gd" id="1_shbub"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_shbub"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_shbub"]
+
+[node name="Sign" type="Node2D" unique_id=409368172]
+position = Vector2(100, 50)
+script = ExtResource("1_shbub")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=2132893642]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=734275663]
+shape = SubResource("RectangleShape2D_shbub")
+
+[node name="PlayerDetector" type="Area2D" parent="." unique_id=1419357107]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="PlayerDetector" unique_id=2063671153]
+shape = SubResource("CircleShape2D_shbub")
+
+[node name="SignLabel" type="Label" parent="." unique_id=852440169]
+text = "test"

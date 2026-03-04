@@ -1,0 +1,30 @@
+[gd_scene format=3 uid="uid://bbbdccymcci63"]
+
+[ext_resource type="Script" uid="uid://d0ksgenkugpd8" path="res://scripts/inventory/inventory_slot.gd" id="1_dxvxp"]
+
+[node name="InventorySlot" type="PanelContainer" unique_id=1800754890]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -26.5
+offset_top = -18.5
+offset_right = 26.5
+offset_bottom = 18.5
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_dxvxp")
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=553573173]
+layout_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer" unique_id=2011656322]
+layout_mode = 2
+
+[node name="IconTexture" type="TextureRect" parent="MarginContainer/HBoxContainer" unique_id=1882528525]
+custom_minimum_size = Vector2(20, 20)
+layout_mode = 2
+
+[node name="CountLabel" type="Label" parent="MarginContainer/HBoxContainer" unique_id=1834317823]
+layout_mode = 2

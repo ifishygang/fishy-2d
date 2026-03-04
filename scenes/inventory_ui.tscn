@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://qh63uwvlo4ff"]
+
+[ext_resource type="Script" uid="uid://crs7d4jvqc8uo" path="res://scripts/inventory/inventory_ui.gd" id="1_tahbm"]
+
+[node name="InventoryUI" type="Control" unique_id=447538164]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_tahbm")
+
+[node name="Panel" type="Panel" parent="." unique_id=1430499577]
+custom_minimum_size = Vector2(140, 80)
+layout_mode = 0
+
+[node name="ItemsLabel" type="RichTextLabel" parent="Panel" unique_id=954024638]
+layout_mode = 0
+bbcode_enabled = true

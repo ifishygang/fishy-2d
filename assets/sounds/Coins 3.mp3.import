@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://43oi64222wke"
+path="res://.godot/imported/Coins 3.mp3-a83722a493d4470f105f65b3e5453e75.mp3str"
+
+[deps]
+
+source_file="res://assets/sounds/Coins 3.mp3"
+dest_files=["res://.godot/imported/Coins 3.mp3-a83722a493d4470f105f65b3e5453e75.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4
